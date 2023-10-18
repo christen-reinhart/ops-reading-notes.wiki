@@ -1,0 +1,1 @@
+[Christen Reinhart Ops-201-Emotional-intelligence-assessment.pdf](https://github.com/christen-reinhart/ops-reading-notes/files/13035118/Christen.Reinhart.Ops-201-Emotional-intelligence-assessment.pdf)
